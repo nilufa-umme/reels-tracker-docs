@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Reels Tracker</title>
+    <style>
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --text-secondary: #475569;
+        --accent: #6366f1;
+        --accent-soft: rgba(99, 102, 241, 0.1);
+        --success: #15803d;
+        --success-soft: rgba(22, 163, 74, 0.1);
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b1120;
+          --surface: #111827;
+          --border: #1f2937;
+          --text: #f8fafc;
+          --text-secondary: #cbd5e1;
+          --accent: #818cf8;
+          --accent-soft: rgba(129, 140, 248, 0.16);
+          --success: #4ade80;
+          --success-soft: rgba(74, 222, 128, 0.14);
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 24px 16px 48px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, Inter, sans-serif;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 28px 24px;
+        box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+      }
+
+      @media (min-width: 640px) {
+        main {
+          padding: 40px 44px;
+        }
+      }
+
+      .nav {
+        display: flex;
+        gap: 16px;
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 18px;
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 4px 11px;
+        border-radius: 999px;
+        background: var(--success-soft);
+        color: var(--success);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        margin-bottom: 12px;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 28px;
+        line-height: 1.25;
+        letter-spacing: -0.02em;
+      }
+
+      .meta {
+        color: var(--text-secondary);
+        font-size: 14px;
+        margin-bottom: 24px;
+      }
+
+      h2 {
+        margin: 28px 0 10px;
+        font-size: 18px;
+        line-height: 1.35;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 6px;
+      }
+
+      p {
+        margin: 0 0 12px;
+        color: var(--text-secondary);
+        font-size: 15px;
+      }
+
+      ul {
+        margin: 0 0 14px;
+        padding-left: 20px;
+        color: var(--text-secondary);
+        font-size: 15px;
+      }
+
+      li {
+        margin-bottom: 6px;
+      }
+
+      strong {
+        color: var(--text);
+      }
+
+      .callout {
+        background: var(--accent-soft);
+        border-left: 4px solid var(--accent);
+        border-radius: 8px;
+        padding: 14px 16px;
+        margin: 18px 0;
+        font-size: 14.5px;
+        color: var(--text);
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      footer {
+        margin-top: 32px;
+        padding-top: 16px;
+        border-top: 1px solid var(--border);
+        font-size: 13px;
+        color: var(--text-secondary);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav class="nav" aria-label="Legal documents">
+        <span>Privacy Policy</span>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+      <span class="badge">Privacy-First Architecture</span>
+      <h1>Reels Tracker Privacy Policy</h1>
+      <div class="meta">
+        Effective Date: December 23, 2026 &middot; Developer: Umme Nilufa Akter &middot;
+        Contact: <a href="mailto:khsvbniloy@gmail.com">khsvbniloy@gmail.com</a>
+      </div>
+
+      <div class="callout">
+        <strong>Our Core Promise:</strong> Both the Reels Tracker browser extension and
+        Android Accessibility Service collect <strong>zero personal messages, video titles,
+        captions, creator names, or URLs</strong> — only anonymized platform names,
+        timestamps, and watch durations. We <strong>never sell your data</strong>.
+      </div>
+
+      <h2>1. Data We Never Collect</h2>
+      <p>
+        Reels Tracker enforces strict schema validation on both client devices and the
+        backend API to guarantee content privacy. We never collect, read, store, or transmit:
+      </p>
+      <ul>
+        <li>Personal messages, chats, comments, notifications, or keystrokes</li>
+        <li>Video URLs, video IDs, titles, descriptions, hashtags, or thumbnails</li>
+        <li>Creator names, channel handles, or profile information of accounts you watch</li>
+        <li>General browsing history, contacts, location, photos, microphone, or camera data</li>
+      </ul>
+
+      <h2>2. Minimal Data We Process</h2>
+      <p>
+        To count your watched Reels &amp; Shorts and calculate screen time across YouTube
+        Shorts, Instagram Reels, Facebook Reels, TikTok, and Snapchat Spotlight, Reels Tracker
+        records only anonymized watch events:
+      </p>
+      <ul>
+        <li><strong>Random Event ID:</strong> A locally generated UUIDv4 used strictly to avoid double-counting.</li>
+        <li><strong>Platform Name:</strong> <code>youtube</code>, <code>instagram</code>, <code>facebook</code>, <code>tiktok</code>, or <code>snapchat</code>.</li>
+        <li><strong>Device Type:</strong> <code>chrome</code>, <code>firefox</code>, or <code>android</code>.</li>
+        <li><strong>Timestamp &amp; Watch Duration:</strong> UTC start time and seconds watched.</li>
+      </ul>
+      <p>
+        <strong>Guest Mode (Default):</strong> On first launch, Reels Tracker generates an
+        anonymous local UUID so you can track immediately without creating an account.
+      </p>
+      <p>
+        <strong>Optional Cross-Device Account:</strong> If you sign up with Email &amp;
+        Password or Continue with Google, we store only your email address, a one-way
+        bcrypt-hashed password (or Google subject ID <code>sub</code>), display name, and
+        a list of your synced devices (device name and last active time) so you can view or
+        disconnect devices anytime.
+      </p>
+
+      <h2>3. Android Accessibility Service Disclosure</h2>
+      <p>
+        The Reels Tracker Android app uses Android's
+        <strong>Accessibility Service</strong> solely to recognize when a supported
+        short-form video feed is open on screen and when you scroll to the next short video,
+        allowing accurate counting and duration tracking.
+      </p>
+      <ul>
+        <li>It never reads messages, passwords, banking apps, or private text.</li>
+        <li>It never performs automated clicks, taps, or actions on your device.</li>
+        <li>You can disable it at any time in <strong>Android Settings &rarr; Accessibility &rarr; Reels Tracker</strong>.</li>
+      </ul>
+
+      <h2>4. Browser Extension Permissions</h2>
+      <p>
+        The browser extension (Chrome, Brave, Edge, Opera, and Firefox) uses only minimal
+        Manifest V3 permissions: <code>storage</code> (local offline queue),
+        <code>alarms</code> (15-minute sync), <code>identity</code> (optional Google Sign-In),
+        and content scripts restricted strictly to the 5 supported short-form video websites.
+      </p>
+
+      <h2>5. No Data Selling &amp; Account Deletion</h2>
+      <p>
+        We <strong>never sell, rent, or share your data</strong> with advertisers, analytics
+        brokers, or third parties. You can sign out or disconnect any synced devices directly
+        in the Account screen at any time. To request permanent deletion of your cloud account
+        and associated watch events, email us at
+        <a href="mailto:khsvbniloy@gmail.com">khsvbniloy@gmail.com</a> from your registered
+        email address.
+      </p>
+
+      <footer>
+        &copy; 2026 Umme Nilufa Akter &middot; Reels Tracker &middot; All rights reserved.
+      </footer>
+    </main>
+  </body>
+</html>
