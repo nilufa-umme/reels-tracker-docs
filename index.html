@@ -1,1 +1,353 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta http-equiv="refresh" content="0; url=privacy.html"><title>Reels Tracker Legal Docs</title></head><body><p><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a></p></body></html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reels Tracker — Privacy-First Reels &amp; Shorts Counter</title>
+    <meta
+      name="description"
+      content="Track your Reels, Shorts, TikTok, and Spotlight watch counts and screen time across Android and desktop browsers—with zero URL or title collection."
+    />
+    <style>
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --surface-muted: #f1f5f9;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --text-secondary: #475569;
+        --accent: #6366f1;
+        --accent-grad: linear-gradient(135deg, #6366f1 0%, #ec4899 100%);
+        --success: #15803d;
+        --success-soft: rgba(22, 163, 74, 0.12);
+        --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b1120;
+          --surface: #111827;
+          --surface-muted: #1e293b;
+          --border: #1f2937;
+          --text: #f8fafc;
+          --text-secondary: #cbd5e1;
+          --accent: #818cf8;
+          --success: #4ade80;
+          --success-soft: rgba(74, 222, 128, 0.14);
+          --shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 24px 16px 56px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, Inter, sans-serif;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .container {
+        max-width: 720px;
+        margin: 0 auto;
+      }
+
+      .hero {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 36px 24px;
+        text-align: center;
+        box-shadow: var(--shadow);
+      }
+
+      @media (min-width: 640px) {
+        .hero {
+          padding: 48px 44px;
+        }
+      }
+
+      .logo-badge {
+        width: 56px;
+        height: 56px;
+        margin: 0 auto 16px;
+        border-radius: 16px;
+        background: var(--accent-grad);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: #ffffff;
+        box-shadow: 0 8px 20px rgba(99, 102, 241, 0.35);
+      }
+
+      .logo-badge svg {
+        width: 28px;
+        height: 28px;
+      }
+
+      .pill {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: var(--success-soft);
+        color: var(--success);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        margin-bottom: 14px;
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: 32px;
+        line-height: 1.2;
+        letter-spacing: -0.025em;
+      }
+
+      .subtitle {
+        margin: 0 auto 24px;
+        max-width: 520px;
+        color: var(--text-secondary);
+        font-size: 15.5px;
+      }
+
+      .cta-group {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .download-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 14px 28px;
+        border-radius: 12px;
+        background: var(--accent-grad);
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: 700;
+        text-decoration: none;
+        box-shadow: 0 8px 22px rgba(99, 102, 241, 0.35);
+        transition: transform 0.15s ease, opacity 0.15s ease;
+      }
+
+      .download-btn:hover {
+        opacity: 0.94;
+        transform: translateY(-1px);
+      }
+
+      .download-meta {
+        font-size: 12.5px;
+        color: var(--text-secondary);
+      }
+
+      .download-meta a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .download-meta a:hover {
+        text-decoration: underline;
+      }
+
+      .platforms {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 24px;
+      }
+
+      .platform-chip {
+        padding: 5px 12px;
+        border-radius: 999px;
+        background: var(--surface-muted);
+        border: 1px solid var(--border);
+        font-size: 12.5px;
+        font-weight: 600;
+        color: var(--text);
+      }
+
+      .card {
+        margin-top: 20px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 24px;
+      }
+
+      h2 {
+        margin: 0 0 14px;
+        font-size: 18px;
+        letter-spacing: -0.01em;
+      }
+
+      ol {
+        margin: 0;
+        padding-left: 20px;
+        color: var(--text-secondary);
+        font-size: 14.5px;
+      }
+
+      ol li {
+        margin-bottom: 10px;
+      }
+
+      ol li strong {
+        color: var(--text);
+      }
+
+      .highlights {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-top: 20px;
+      }
+
+      @media (min-width: 600px) {
+        .highlights {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .highlight-box {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 18px;
+      }
+
+      .highlight-box h3 {
+        margin: 0 0 6px;
+        font-size: 14.5px;
+      }
+
+      .highlight-box p {
+        margin: 0;
+        font-size: 13px;
+        color: var(--text-secondary);
+      }
+
+      footer {
+        margin-top: 28px;
+        text-align: center;
+        font-size: 13px;
+        color: var(--text-secondary);
+      }
+
+      .footer-links {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-bottom: 10px;
+      }
+
+      .footer-links a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .footer-links a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <section class="hero">
+        <div class="logo-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5.14v14l11-7-11-7z"></path>
+          </svg>
+        </div>
+        <div class="pill">Privacy-First &middot; Zero URLs or Video Titles Collected</div>
+        <h1>Reels Tracker</h1>
+        <p class="subtitle">
+          Count every short-form video you watch and track your daily screen time across
+          Android and desktop browsers—with instant Guest Mode and optional cross-device sync.
+        </p>
+
+        <div class="cta-group">
+          <a
+            class="download-btn"
+            href="https://github.com/nilufa-umme/reels-tracker-docs/releases/latest/download/reels-tracker-v1.0.0.apk"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Download Android APK (v1.0.0)
+          </a>
+          <div class="download-meta">
+            Android 6.0+ &middot;
+            <a href="https://github.com/nilufa-umme/reels-tracker-docs/releases" target="_blank" rel="noopener noreferrer">
+              View all releases
+            </a>
+          </div>
+        </div>
+
+        <div class="platforms" aria-label="Supported platforms">
+          <span class="platform-chip">YouTube Shorts</span>
+          <span class="platform-chip">Instagram Reels</span>
+          <span class="platform-chip">Facebook Reels</span>
+          <span class="platform-chip">TikTok</span>
+          <span class="platform-chip">Snapchat Spotlight</span>
+        </div>
+      </section>
+
+      <section class="highlights" aria-label="Key features">
+        <div class="highlight-box">
+          <h3>Instant Guest Mode</h3>
+          <p>Start tracking immediately with zero sign-up required. Create an account later without losing history.</p>
+        </div>
+        <div class="highlight-box">
+          <h3>Cross-Device Sync</h3>
+          <p>Sign in with Email or Google to combine totals across Android, Chrome, Brave, Edge, Opera, and Firefox.</p>
+        </div>
+        <div class="highlight-box">
+          <h3>Strict Privacy</h3>
+          <p>Only anonymized platform names, timestamps, and durations are recorded—never messages, titles, or URLs.</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>How to Install on Android</h2>
+        <ol>
+          <li>
+            Tap <strong>Download Android APK (v1.0.0)</strong> above to save
+            <code>reels-tracker-v1.0.0.apk</code> to your phone.
+          </li>
+          <li>
+            Open the downloaded file. If Android prompts you, tap <strong>Settings</strong>
+            and enable <strong>Allow from this source</strong>, then tap <strong>Install</strong>.
+          </li>
+          <li>
+            Open <strong>Reels Tracker</strong> and enable the Accessibility Service when
+            prompted so it can privately count Reels &amp; Shorts as you scroll.
+          </li>
+        </ol>
+      </section>
+
+      <footer>
+        <div class="footer-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="mailto:khsvbniloy@gmail.com">Support</a>
+        </div>
+        <div>&copy; 2026 Umme Nilufa Akter &middot; Reels Tracker &middot; All rights reserved.</div>
+      </footer>
+    </main>
+  </body>
+</html>
